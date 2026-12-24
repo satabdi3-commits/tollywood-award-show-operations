@@ -1,0 +1,4 @@
+Record ID,Guest Type,Display Name / Alias,Approved Arrival Window,Assigned Liaison Role,Arrival Status,Welcome / Holding Area,Seating Zone,Movement Requirement,Special Instruction Status,Escalation Contact,Notes
+G-001,Guest,Sample Guest A,To confirm,Guest Liaison,Not confirmed,Approved holding area,Zone A,Standard,Pending,Guest Relations Lead,All entries are fictional placeholders
+G-002,Presenter,Sample Presenter B,To confirm,Presenter Liaison,Not confirmed,Approved holding area,Stage-side holding,Stage call as per approved cue,Pending,Stage Manager,Do not place real celebrity itineraries in public GitHub
+G-003,VIP,Sample VIP C,To confirm,VIP Liaison,Not confirmed,Approved holding area,Reserved zone,Escort by assigned liaison,Pending,VIP / Security Lead,Use restricted internal tracker for real operations

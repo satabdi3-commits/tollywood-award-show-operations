@@ -1,0 +1,10 @@
+Department,Role / Position,Primary Responsibility,Reports To,Coordination Point,Pre-event Check,Event-day Check,Escalation Boundary
+Event Operations,Event Operations Coordinator,Track cross-team actions and handovers,Project / Event Lead,Operations desk,Latest trackers and brief ready,Monitor progress and log issues,Escalate decisions outside delegated authority
+Front of House,FOH Lead,Guest arrival seating and ushers,Operations Lead,Guest entrance,Approved seating plan and staff brief,Manage guest flow and exceptions,Do not override security or venue instructions
+Backstage,Backstage Coordinator,Team readiness and stage-side handovers,Stage Manager,Backstage control point,Role list and approved call sheet,Track readiness and handovers,Show caller controls cues
+Creative,Creative Coordinator,Poster graphics and nomination video status,Creative / Client Lead,Creative office / production desk,Approved copy and version log,Confirm final files and playback check,Only authorised owner approves content
+Vendor Liaison,Vendor Coordinator,Vendor follow-up and readiness,Operations Lead,Vendor check-in point,Arrival and deliverable confirmations,Track setup and open issues,No contract or payment authority assumed
+Sponsor Liaison,Sponsor Coordinator,Meeting follow-up and approved deliverables,Client / Sponsor Lead,Sponsor liaison point,Action list and approved artwork,Support sponsor guest and branding coordination,No commercial commitments
+Security,Security Liaison,Share operational updates with security lead,Operations Lead,Approved control point,Confirm reporting route,Refer concerns to security lead,Does not direct security tactics or deployment
+Food / Catering,Food Department Liaison,Coordinate service readiness and guest-area updates,Hospitality Lead,Catering service point,Menu and service timing confirmation,Track service issues and escalate,Food safety decisions remain with qualified caterer
+Guest / Celebrity,Guest or VIP Liaison,Coordinate assigned guest support,Guest Relations Lead,Approved welcome / holding area,Confirm approved movement details,Provide discreet escort and handover,Follow security and client protocol

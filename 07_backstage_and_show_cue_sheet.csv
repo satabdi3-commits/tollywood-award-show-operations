@@ -1,0 +1,7 @@
+Cue ID,Planned Segment,Readiness Check,Backstage Coordinator Action,Responsible Lead,Required Confirmation,Status,Escalation
+BC-01,Opening,Host and opening content ready,Confirm host reporting and holding point,Stage Manager,Stage Manager approval,Pending,Production Lead
+BC-02,Leadership address,Speaker and approved presentation ready,Confirm speaker liaison and presentation handover,Speaker Liaison,Client Programme Lead,Pending,Client Lead
+BC-03,Award segment,Presenter and award items ready,Check next sequence and stage-side handover,Backstage Coordinator,Stage Manager,Pending,Show Caller
+BC-04,Nomination video,Correct approved file and playback cue,Confirm file version and technical playback check,Creative / AV Liaison,Production Lead,Pending,Production Lead
+BC-05,Performance,Performer readiness and stage clear,Coordinate reporting point and stage handover,Backstage Coordinator,Stage Manager,Pending,Production Lead
+BC-06,Closing,Closing speaker and final content ready,Confirm final cue readiness,Stage Manager,Client Programme Lead,Pending,Show Caller
